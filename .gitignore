@@ -1,0 +1,23 @@
+# .gitignore file content
+
+# Build directories
+build/
+*.build
+*-Debug/
+*-Release/
+bin/
+obj/
+
+# Qt specific
+*.user
+*.qmlc
+*.jsc
+Makefile*
+debug/
+release/
+.qmake.stash
+
+# IDE/Editor specific
+.vscode/
+.idea/
+*.autosave
